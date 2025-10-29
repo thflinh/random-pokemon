@@ -39,6 +39,10 @@ My chosen API for this project is **PokéAPI** — https://pokeapi.co/api/v2/pok
 
 Here's a video / GIF that demos all of the app's implemented features:
 
+
+https://github.com/user-attachments/assets/526135e6-9695-41a7-b486-d2936b53f7c8
+
+
 <img src='https://i.imgur.com/YOURGIFLINK.gif' title='Video Demo' width='250' alt='Video Demo' />
 
 GIF created with **ScreenToGif**
